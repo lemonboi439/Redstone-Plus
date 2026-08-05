@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "redstone-plus",
+  "version": "${version}",
+  "name": "Redstone-Plus",
+  "description": "Expands redstone gameplay while preserving vanilla redstone behaviour.",
+  "authors": [
+    "lemonboi439"
+  ],
+  "contact": {
+    "sources": "https://github.com/lemonboi439/Redstone-Plus",
+    "issues": "https://github.com/lemonboi439/Redstone-Plus/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/redstone-plus/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-datagen": [
+      "me.lemonboi439.redstonePlus.client.RedstonePlusDataGenerator"
+    ],
+    "client": [
+      "me.lemonboi439.redstonePlus.client.RedstonePlusClient"
+    ],
+    "main": [
+      "me.lemonboi439.redstonePlus.RedstonePlus"
+    ]
+  },
+  "mixins": [
+    "redstone-plus.mixins.json",
+    {
+      "config": "redstone-plus.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
