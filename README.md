@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Redstone Plus
 
 Redstone Plus is a Fabric mod for Minecraft 26.2 that expands redstone gameplay while preserving vanilla redstone behaviour and expectations.
@@ -33,4 +34,8 @@ Contributions and ideas are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE.txt).
+This project is licensed under the [MIT License](LICENSE).
+=======
+# Redstone-Plus
+Additional Redstone Mechanics!
+>>>>>>> origin/main
